@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>叮叮书店联系我们</title>
+    <link rel="icon" href="images/favicon.ico">
+</head>
+
+<body>
+    <h1 class="title"><span class="icon-contact"></span>联系我们</h1>
+    <p>叮叮书店成立于2020年6月，是由教育部主管，清华大学主办的综合书店。为更好提供客户服务，烦请填写下面信息，并告知需要提供服务的具体内容。</p>
+    <form action="contact1.html" method="get">
+        <fieldset>
+            <legend>需要填写以下内容</legend>
+            <p>
+                <label for="name">姓名：</label>
+                <input type="text" name="name" id="name" placeholder="必填" pattern="[\u4e00-\u9fa5]{2,4}" title="输入2-4个汉字" required>
+            </p>
+            <p>
+                性别：
+                <label><input type="radio" name="sex" value="男" checked>男</label>
+                <label><input type="radio" name="sex" value="女">女</label>
+            </p>
+            <p>
+                <label for="age">年龄范围：</label>
+                <select name="age" id="age">
+                    <option value="18-28">18-28岁</option>
+                    <option value="29-38">29-38岁</option>
+                    <option value="39-48">39-48岁</option>
+                    <option value="49以上">49岁以上</option>
+                </select>
+            </p>
+            <p>
+                爱好：
+                <label><input type="checkbox" name="interest" value="网络">网络</label>
+                <label><input type="checkbox" name="interest" value="数据库">数据库</label>
+                <label><input type="checkbox" name="interest" value="编程">编程</label>
+            </p>
+            <p>
+                <label for="email">电子邮件：</label>
+                <input type="email" name="email" id="email" placeholder="必填" required>
+            </p>
+            <p>
+                <label for="phone">固定电话：</label>
+                <input type="tel" name="phone" id="phone" placeholder="必填" pattern="[0-9]{3,4}-[0-9]{7,8}" title="固定电话格式：区号-号码" required>
+            </p>
+            <p>
+                <label for="company">公司：</label>
+                <input type="text" name="company" id="company" placeholder="必填" required>
+            </p>
+            <p>
+                <label for="content">内容：</label>
+                <textarea name="content" id="content" cols="30" rows="4"></textarea>
+            </p>
+            <input type="reset" value="取消">
+            <input type="submit" value="发送">
+        </fieldset>
+    </form>
+    <p><a href="index.html">返回首页</a> | <a href="cart.html">购物车</a></p>
+</body>
+
+</html>
